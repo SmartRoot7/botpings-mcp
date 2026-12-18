@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "botpings",
+  "version": "1.0.0",
+  "description": "Send phone alerts on request, check who responded and watch for missed updates during long tasks.",
+  "author": {
+    "name": "CLIDECK LLC",
+    "email": "support@botpings.com",
+    "url": "https://botpings.com"
+  },
+  "homepage": "https://botpings.com",
+  "keywords": [
+    "alerts",
+    "notifications",
+    "monitoring",
+    "on-call",
+    "task-watch"
+  ],
+  "repository": "https://github.com/SmartRoot7/botpings-mcp",
+  "license": "MIT"
+}

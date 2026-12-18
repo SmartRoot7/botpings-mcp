@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "botpings",
+  "version": "1.0.0",
+  "description": "Send phone alerts on request, check who responded and watch for missed updates during long tasks.",
+  "author": {
+    "name": "CLIDECK LLC",
+    "url": "https://botpings.com"
+  },
+  "displayName": "BotPings",
+  "logo": "./assets/icon.png",
+  "suggestedPrompts": [
+    "List my available BotPings channels without sending anything.",
+    "Check whether anyone acknowledged my last alert.",
+    "Show active task watches without changing them."
+  ]
+}

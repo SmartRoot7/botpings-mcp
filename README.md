@@ -1,6 +1,6 @@
 # BotPings MCP
 
-Send a phone alert when a build fails, check who took responsibility or watch a long task for missed updates. This repository contains the public registry entry for the hosted BotPings service from CLIDECK LLC.
+Send a phone alert when a build fails, check who took responsibility or watch a long task for missed updates. This repository contains the portable plugin and public registry entry for the hosted BotPings service from CLIDECK LLC.
 
 ## Connect your agent
 
@@ -22,3 +22,13 @@ If Me reaches only you, you can ask for one Normal test alert. Keep the returned
 - [Watch a long task](https://botpings.com/guides/watch-a-long-task)
 - [Revoke access](https://botpings.com/guides/revoke-agent-access)
 - [Privacy](https://botpings.com/privacy), [terms](https://botpings.com/terms) and [support](https://botpings.com/support)
+
+## Plugin skills
+
+Install the plugin from this repository in a client that supports Agent Plugins. It includes the same MCP connection and three skills. If you already have a working connection, avoid adding a second one.
+
+- **send-alert** sends one notification to the channel you specify. A shared channel can reach other people.
+- **check-alert** looks up delivery, acknowledgment and resolution without changing the alert.
+- **watch-task** sets a deadline for the next progress report. A missed report can alert the channel even if the agent has stopped.
+
+The MIT license covers the plugin files. The hosted service has its own [terms](https://botpings.com/terms).
