@@ -1,0 +1,28 @@
+name: Publish BotPings to the MCP Registry
+on: workflow_dispatch
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    if: github.repository == 'SmartRoot7/botpings-mcp' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Verify the publisher and validate the listing
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 --max-time 60 -o publisher.tar.gz https://github.com/modelcontextprotocol/registry/releases/download/v1.8.36/mcp-publisher_linux_amd64.tar.gz
+          echo '3d76bc8282264915d92b5a6ca4b9936f30ab4198224934252e1ca7938b10cde4  publisher.tar.gz' | sha256sum --check
+          tar -xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher validate server.json
+      - name: Publish the reviewed metadata
+        run: |
+          set -euo pipefail
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish --skip-existing server.json

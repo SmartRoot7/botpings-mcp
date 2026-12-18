@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.SmartRoot7/botpings",
+  "title": "BotPings",
+  "description": "Send phone alerts to Android or iPhone, see who responded and get alerts when tasks miss a check-in.",
+  "version": "0.1.0",
+  "websiteUrl": "https://botpings.com/docs/mcp",
+  "repository": {
+    "url": "https://github.com/SmartRoot7/botpings-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://botpings.com/images/botpings/app-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["120x120"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://botpings.com/mcp"
+    }
+  ]
+}
