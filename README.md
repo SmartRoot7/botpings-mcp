@@ -2,6 +2,8 @@
 
 Send a phone alert when a build fails, check who took responsibility or watch a long task for missed updates. This repository contains the portable plugin and public registry entry for the hosted BotPings service from CLIDECK LLC.
 
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=botpings&config=%7B%22url%22%3A%22https%3A%2F%2Fbotpings.com%2Fmcp%22%7D)
+
 ## Connect your agent
 
 1. Sign in to BotPings on your iPhone or Android phone. Check who receives alerts in the Me channel.
